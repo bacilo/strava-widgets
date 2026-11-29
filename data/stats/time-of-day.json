@@ -1,26 +1,26 @@
 [
   {
     "period": "Morning (6am-12pm)",
-    "runCount": 1086,
-    "totalKm": 13848.853950000012,
-    "percentage": 55.4364471669219
+    "runCount": 1087,
+    "totalKm": 13868.900390000012,
+    "percentage": 55.45918367346939
   },
   {
     "period": "Afternoon (12pm-6pm)",
     "runCount": 365,
     "totalKm": 4058.8316400000035,
-    "percentage": 18.631955079122
+    "percentage": 18.622448979591837
   },
   {
     "period": "Evening (6pm-10pm)",
     "runCount": 32,
     "totalKm": 313.50870000000003,
-    "percentage": 1.6334864726901481
+    "percentage": 1.6326530612244898
   },
   {
     "period": "Night (10pm-6am)",
     "runCount": 476,
     "totalKm": 5360.297579999998,
-    "percentage": 24.298111281265953
+    "percentage": 24.285714285714285
   }
 ]

@@ -1,10 +1,10 @@
 {
-  "totalKm": 23581.491869999987,
-  "totalRuns": 1959,
-  "totalHours": 2250.3569444444443,
-  "totalElevation": 126782.17888479996,
-  "avgPaceMinPerKm": 5.7257368367960915,
+  "totalKm": 23601.538309999985,
+  "totalRuns": 1960,
+  "totalHours": 2252.31,
+  "totalElevation": 126810.58880879996,
+  "avgPaceMinPerKm": 5.725838639201814,
   "firstActivityDate": "2011-08-16T18:55:32Z",
-  "lastActivityDate": "2026-11-27T07:00:12Z",
-  "generatedAt": "2026-11-28T13:51:54.968Z"
+  "lastActivityDate": "2026-11-29T08:57:08Z",
+  "generatedAt": "2026-11-29T13:57:26.804Z"
 }
