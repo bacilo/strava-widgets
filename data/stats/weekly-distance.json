@@ -4006,5 +4006,13 @@
     "avgPaceMinPerKm": 5.84421461907138,
     "elevationGain": 121.38803399999999,
     "totalMovingTimeMin": 467.68333333333334
+  },
+  {
+    "weekStartISO": "2026-11-30T00:00:00.000Z",
+    "totalKm": 15.007909999999999,
+    "runCount": 1,
+    "avgPaceMinPerKm": 6.08012707965333,
+    "elevationGain": 38.01831,
+    "totalMovingTimeMin": 91.25
   }
 ]
