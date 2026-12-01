@@ -243,5 +243,12 @@
     "totalKm": 335.16418,
     "totalRuns": 26,
     "totalHours": 32.752500000000005
+  },
+  {
+    "year": 2026,
+    "month": 12,
+    "totalKm": 11.01149,
+    "totalRuns": 1,
+    "totalHours": 1.0766666666666667
   }
 ]
