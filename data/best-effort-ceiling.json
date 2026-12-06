@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
   "note": "Machine-written. Exists because data/stats/ is gitignored and starts empty on every CI runner, so this file is the only durable record of the previous run's derived personal plausibility ceiling. Committed so a ceiling move is a blameable commit (Phase 28 D-06/D-07). Do not hand-edit; a malformed entry degrades that one distance to a warning, never an abort.",
-  "generatedAt": "2026-12-05T13:59:39.005Z",
+  "generatedAt": "2026-12-06T14:11:08.654Z",
   "ceilings": {
     "400m": {
       "ceilingMps": 5.0147,
       "p90Mps": 3.9177277179236047,
-      "populationN": 1922
+      "populationN": 1923
     },
     "1k": {
-      "ceilingMps": 4.7077,
-      "p90Mps": 3.677822728944465,
-      "populationN": 1919
+      "ceilingMps": 4.7059,
+      "p90Mps": 3.676470588235294,
+      "populationN": 1920
     },
     "1mi": {
       "ceilingMps": 4.591,
       "p90Mps": 3.5866815244038337,
-      "populationN": 1914
+      "populationN": 1915
     },
     "5k": {
       "ceilingMps": 4.3346,
       "p90Mps": 3.3863867253640367,
-      "populationN": 1797
+      "populationN": 1798
     },
     "10k": {
       "ceilingMps": 4.2274,
       "p90Mps": 3.302618976848641,
-      "populationN": 1246
+      "populationN": 1247
     },
     "half": {
       "ceilingMps": null,
       "p90Mps": null,
-      "populationN": 73
+      "populationN": 74
     },
     "marathon": {
       "ceilingMps": null,
