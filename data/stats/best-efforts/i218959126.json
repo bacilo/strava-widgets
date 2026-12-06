@@ -1,0 +1,81 @@
+{
+  "activityId": "i218959126",
+  "startDate": "2026-12-06T07:10:42Z",
+  "distanceSource": "native",
+  "efforts": [
+    {
+      "distance": "400m",
+      "durationSec": 119.2,
+      "paceSecPerKm": 298.1,
+      "startOffsetSec": 1170,
+      "endOffsetSec": 1289.2,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1k",
+      "durationSec": 302.2,
+      "paceSecPerKm": 302.2,
+      "startOffsetSec": 989,
+      "endOffsetSec": 1291.2,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1mi",
+      "durationSec": 487.5,
+      "paceSecPerKm": 302.9,
+      "startOffsetSec": 808,
+      "endOffsetSec": 1295.5,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "5k",
+      "durationSec": 1552.7,
+      "paceSecPerKm": 310.5,
+      "startOffsetSec": 73,
+      "endOffsetSec": 1625.7,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "10k",
+      "durationSec": 3371.2,
+      "paceSecPerKm": 337.1,
+      "startOffsetSec": 73,
+      "endOffsetSec": 3444.2,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "half",
+      "durationSec": 7360.3,
+      "paceSecPerKm": 348.9,
+      "startOffsetSec": 71,
+      "endOffsetSec": 7431.3,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    }
+  ],
+  "excludedFromRecords": false,
+  "contaminatedMetres": 0
+}

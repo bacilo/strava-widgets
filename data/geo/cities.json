@@ -14,18 +14,18 @@
     "totalDistanceKm": 3173.4
   },
   {
+    "cityName": "Herlev",
+    "countryName": "Denmark",
+    "countryIso2": "DK",
+    "activityCount": 159,
+    "totalDistanceKm": 1981.2
+  },
+  {
     "cityName": "Christianshavn",
     "countryName": "Denmark",
     "countryIso2": "DK",
     "activityCount": 173,
     "totalDistanceKm": 1969.1
-  },
-  {
-    "cityName": "Herlev",
-    "countryName": "Denmark",
-    "countryIso2": "DK",
-    "activityCount": 158,
-    "totalDistanceKm": 1950.5
   },
   {
     "cityName": "Alvalade",
