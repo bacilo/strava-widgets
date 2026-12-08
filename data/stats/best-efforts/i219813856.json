@@ -1,0 +1,76 @@
+{
+  "activityId": "i219813856",
+  "startDate": "2026-12-08T06:50:09Z",
+  "distanceSource": "native",
+  "efforts": [
+    {
+      "distance": "400m",
+      "durationSec": 117.3,
+      "paceSecPerKm": 293.4,
+      "startOffsetSec": 3464,
+      "endOffsetSec": 3581.3,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1k",
+      "durationSec": 314.6,
+      "paceSecPerKm": 314.6,
+      "startOffsetSec": 3928,
+      "endOffsetSec": 4242.6,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1mi",
+      "durationSec": 524.8,
+      "paceSecPerKm": 326.1,
+      "startOffsetSec": 3493,
+      "endOffsetSec": 4017.8,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "5k",
+      "durationSec": 1737.1,
+      "paceSecPerKm": 347.4,
+      "startOffsetSec": 238,
+      "endOffsetSec": 1975.1,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": {
+        "guard": "unreliable-segment",
+        "reason": "contaminated window: 5k in 1734.3s at t=203.0-1937.3s, intersecting an unreliable segment at t=203.0-204.0s (isolated-jump, 13.1m/1.0s)",
+        "durationSec": 1734.3,
+        "paceSecPerKm": 346.9,
+        "startOffsetSec": 203,
+        "endOffsetSec": 1937.3
+      },
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "10k",
+      "durationSec": 3771.3,
+      "paceSecPerKm": 377.1,
+      "startOffsetSec": 894,
+      "endOffsetSec": 4665.3,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    }
+  ],
+  "excludedFromRecords": false,
+  "contaminatedMetres": 13.1
+}
