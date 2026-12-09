@@ -90096,6 +90096,51 @@
       "cityName": "Herlev",
       "countryName": "Denmark",
       "countryIso2": "DK"
+    },
+    "55.7085,12.456": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6944,12.4435": {
+      "cityName": "Rødovre",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6867,12.4289": {
+      "cityName": "Rødovre",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6887,12.4062": {
+      "cityName": "Glostrup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6966,12.3837": {
+      "cityName": "Glostrup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7093,12.3757": {
+      "cityName": "Ballerup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.713,12.3835": {
+      "cityName": "Ballerup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7064,12.4023": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7076,12.4297": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
     }
   }
 }
