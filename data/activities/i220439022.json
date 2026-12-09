@@ -1,0 +1,25 @@
+{
+  "id": "i220439022",
+  "name": "Herlev Running",
+  "type": "Run",
+  "start_date": "2026-12-09T13:43:17Z",
+  "start_date_local": "2026-12-09T14:43:17",
+  "distance": 18237.1,
+  "moving_time": 6286,
+  "elapsed_time": 6310,
+  "total_elevation_gain": 26.966747,
+  "average_speed": 2.9,
+  "max_speed": 3.396,
+  "average_heartrate": 155,
+  "max_heartrate": 176,
+  "start_latlng": [
+    55.715046,
+    12.444614
+  ],
+  "map": {
+    "summary_polyline": "az`sIyq}jABO?QAS?SE]AGAYEKEKIcAAG?GGY@G@S?QAm@?Q@O@MAGGw@Cw@@[@g@Ae@?IB{@?SAeADcA@SB[AS?q@E_AAI?_@AQ?I?QAy@?}@?QA[Im@GaAGs@?ICq@DWPa@D?PA\\AJAPEXe@Fc@@IP{CAg@FcA?GBeA@Q@GLcA@QN{@BEZg@DMPm@B[?gA@EPQ`@Y^g@La@N]J[LUVu@BGXy@DWBGTs@JYVy@@GFWFWDMHUFMJQT]b@[NAd@CN@d@DD@\\LRNZXV`@BBNTFJDD\\d@BDDDZh@LP^b@HH@F\\`@NRHJBD\\r@BB\\d@Vd@PTVR\\d@HL\\b@PX\\j@LRDF\\n@NR`@^BBNFNI\\OV`@BDZ`@FLBDXj@JNVb@DBVRHJNRRZZf@HFX`@TV\\`@\\j@^j@FHb@b@BBDBZDD?`@VJ@X?B@f@DD@b@@f@BN?LBT@^FT?J?b@BHANATHPRHFZVT\\\\f@BB`@x@BBXZ@BLBNJBDFJVl@VTNTBBFFb@`@VXJBf@HRSJw@DSBAX`@\\f@JH\\b@^^@@JJLPBBTTJL`@b@DBZTXP`@ZPPDF\\Nd@VBB`@\\HHb@^BB`@h@@DVb@DFJLVb@Vr@Xr@JLb@f@HLHP`@Zb@d@LN`@j@b@d@BDb@\\LL`@b@`@h@T\\`@b@DB^t@FJ^d@NLTLBBHBVRb@^d@ZBBd@`@\\VNPZd@BDLTJPJHR^Xn@BDXb@Xf@`@l@DDJLV`@^p@HH`@j@BDb@j@@F\\d@HL`@h@DNXh@R`@DFLPPTJNT^^d@BDPXTVJPPNJJLJX\\HFRLVLLHTLLHVNHFb@d@BDFJDDZd@Xf@P^PXZl@BDXf@^j@HJd@n@JJb@^DB`@Z^ZVLb@b@?BIb@G\\C\\Mz@Qx@Gj@CDO~@DPJT`@Vb@VFB`@XDD^d@FLXr@@FLl@BN@H@PB^@N@ZB^Nn@V^b@P`@RNFb@TBBHD`@LHDVLD@HDB@VJZJD@ZJDBTHNNJNRx@@F@DB`AEd@CNUp@_@^CBE@c@FI?_@BO@E?[EGA[@QAU@Y?a@@I?YFQ@c@Be@Jg@BOBa@RCDWl@Eh@Ad@@t@?j@Hb@AL@z@Bt@?~@@J@x@AhAAFUj@CFERGHKJe@Ne@Lg@HE@g@He@FKBe@Jc@XEB[d@EDYX_@XKf@Ej@Gp@Mz@KbAK|@I~@Kt@I|@Mz@ENSXKNAFFj@@t@E`A?FDp@Vr@Bt@Sj@Yd@Kl@?d@?`@B~@A~@?|@Av@CbAEfA?PB`A@\\Br@?RB`A?RAbA?HC`AAHE|@AHG`AAFEbAI|@At@?`AAPGfAGt@Cp@AN?`A@P@dA@F@bA?fA?FAj@HbAZj@DD`@^HDb@XBDBFTb@\\n@BB\\d@FHXX\\d@BD\\`@^d@PRX`@^d@JJ\\f@FHHNLFd@NHBNHJNFHACKKWU][]HMj@AFQ~@AFSz@CFAFQp@K\\Kd@Sn@AFQv@ELWx@Md@Mn@G`@M`ACPARCZEl@Gt@APK`A?FCZG~@E`AAHA~@C`AAP@bAAbA?HD~@?HD`A?F@~@Bt@B~@?H?p@DfABbA@~@B|@@v@A~@AbAAR?bA?H@~@@p@@n@?b@A`A?HM~@_@L_@Z_@\\ED[f@]d@CD]b@_@^CD_@b@GJ_@b@ML_@h@IH]h@CDYl@MZ_@Zc@LE@c@\\_@V]d@IF_@d@IH[^e@`@]ZQV_@b@GFc@`@a@^OLa@X[LYJe@Re@NC@a@HEBc@Jc@PEB]f@Wr@CFCLIh@ENOd@EHUv@Ux@CFAFCFENAH?HAH?H@H?HDj@BX@l@@~@Hl@@H@PBZ@NB`ABF@dAGd@Md@I`AETO|@S|@AFKt@Mp@Oz@Sv@Y`@I?O?e@MACCEWg@MQCE[m@CGU[Ui@O[}AkDIIWs@KUQBQh@G^AHKz@AFO|@GVO|@ERM|@CNSz@IVQd@U^a@^IFSTGFa@b@OXWd@Yn@MRQb@Yn@GJCFCB_@h@GHUNYJYJOBe@AC@[TUt@AHI`@AHM`AEXIt@Mr@CFYt@AF[l@CBa@d@IF_@REBc@LE@e@BE?g@@IAe@E_@Gg@KIECAc@SOG[W_@Qc@WCCc@[]We@UIEME[Og@Oc@ICAc@Ic@Gc@MIAIC_@S[QSOQQ]]Ug@[k@[g@GKGIF|@AHUb@Yr@]p@ELWr@CDUf@KTY`@Q^MZMXMXW\\E?_@O??B@NN?@GFa@PSJIHIFYPMHCBC@a@Za@\\IH_@^ABYZ]VILYv@AF[v@EHYj@CHS|@AFKr@Uv@CLM~@CNI`AAHIp@QBe@QICe@AI?WIKOAEAm@?G?c@?IOs@K]AAGi@AESWSW?E@_@@OBMDYBk@U{@?EIe@EQCEIUGOCCY_@UOSIEICEOYOa@GSIUEMAGGWAc@?w@Ge@ACQOGAe@EUEE?c@Ke@W[i@Qw@?GMy@Fk@Nu@@GLc@HULc@Tm@Zq@Zi@BEZo@JQPc@DQ@ETk@Xq@J[Zu@HSVm@J_@BETq@BEVq@Fe@L{@JWHWJs@Nm@Ly@@GHk@B_@D_@@GLo@Py@Ps@Rw@F]TOFEDOPaAJe@R{@N{@Lq@HWNu@Le@DQPy@@GPm@Ns@Ha@H]JQBGJe@BGJm@@GLu@R}@J_@Ji@H_@R{@BGPy@DYDe@Ba@@SF}@BQF_ABe@DaAD_A@WFeA@ID_A?I?I@o@?a@@eA?OLURGN?d@ANAd@AHAXCHCTK@C?EAUAaAAgACgA?Q?KEaA?Q?c@?[F{@Pc@TGLEPCD?JEJAb@GDALI@CTEFAH?J?B?^K`@Of@?^Rf@Hd@Ob@_@PATJVJH@H?b@QBCBGBELM`@?`@Ld@BHa@?g@Fc@DYJaABQP{@Dm@Bs@EcA?IO_AIa@GOAICGYk@Wg@CEWi@Yu@[q@GMYs@CEWo@GQUy@EQU_AM]Us@CGWs@CIGOU{@GMWy@CGWw@GMWy@CIUu@GSUy@COQw@AICGSu@Ke@Su@Ig@Qq@CKAGSo@Su@AGOo@Sy@Sy@GYG_@AGOaAGi@G_ABaA?G?[@[?ODc@Dw@D_ABQFeA@G@OHm@H_A@EH}@@GDY@IBSBY@QHi@F]Fg@H}@@IJcAFk@Da@?GH_A@IJcADm@H_ABY@SJ}@@GLm@L}@Fc@F}@AIA}@@iACaACEY][[KMCM?O?aAAKB_@DWAeA?K?Y?a@?IAg@@m@QwDOq@M{@EcAAGGgAASAaA?YD_A?GF{@@IB}@JeAN_A@ER{@Nk@Rw@FUR}@HYXk@DKZm@@ELg@?INaDGy@AO@s@Ry@C_@Me@Qw@AGWu@AEM[Oc@Wo@ACCEKe@Gc@?e@B_A@S@_A@]AcAEaACQG_AAKGaAAIGaAEc@Ca@A]Ee@Ck@I{@IcAEaAAGEaAG}@IeAAQIcAAIK}@AQGo@?IAGIm@M}@CWO_AAEE]CIO}@OaAK}@AIK_AEQU{@[k@GKUq@CEQw@Q{@AEOq@C]?GAu@C{@FaADYFo@Pw@XYPQJIFCF?DK@c@U[Ua@_@Qg@KCAe@UEAg@SCAg@UIGc@SIGc@YGEe@_@GE_@]IIa@[IEe@Qc@Ki@Cc@F[NWL_@LMFg@PIBe@NE@a@PIBIDg@Ha@Pe@PIDg@PKFa@J_@XAF@l@Hz@D`@Jz@@F@XBj@Fx@Df@ANGJGH"
+  },
+  "source_provider": "intervals",
+  "source_raw_id": "i220439022",
+  "strava_id": null
+}
