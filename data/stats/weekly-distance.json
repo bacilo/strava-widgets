@@ -4017,10 +4017,10 @@
   },
   {
     "weekStartISO": "2026-12-07T00:00:00.000Z",
-    "totalKm": 30.83844,
-    "runCount": 2,
-    "avgPaceMinPerKm": 5.742832646528164,
-    "elevationGain": 45.548515,
-    "totalMovingTimeMin": 177.1
+    "totalKm": 43.46384,
+    "runCount": 3,
+    "avgPaceMinPerKm": 5.898773171752274,
+    "elevationGain": 73.323431,
+    "totalMovingTimeMin": 256.3833333333333
   }
 ]
