@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generated_at": "2026-12-09T18:41:41.028Z",
+  "generated_at": "2026-12-10T20:34:09.113Z",
   "note": "Stream availability index for data/streams/. Written by both backfill-streams and the daily intervals.icu sync. available:false means no data/streams/<id>.json exists for that activity.",
   "totals": {
-    "activities": 1967,
-    "with_streams": 1942,
+    "activities": 1968,
+    "with_streams": 1943,
     "without_streams": 25,
     "by_reason": {
       "manual": 23,
@@ -25351,6 +25351,19 @@
       "source": "intervals",
       "distanceSource": "native",
       "sampleCount": 1422,
+      "channels": {
+        "time": true,
+        "distance": true,
+        "hr": true,
+        "cadence": true,
+        "elevation": true
+      }
+    },
+    "i220741086": {
+      "available": true,
+      "source": "intervals",
+      "distanceSource": "native",
+      "sampleCount": 1112,
       "channels": {
         "time": true,
         "distance": true,
