@@ -90191,6 +90191,51 @@
       "cityName": "Christianshavn",
       "countryName": "Denmark",
       "countryIso2": "DK"
+    },
+    "55.7179,12.4433": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7099,12.4579": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.697,12.4462": {
+      "cityName": "Rødovre",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6857,12.4307": {
+      "cityName": "Rødovre",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.691,12.412": {
+      "cityName": "Glostrup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6929,12.3897": {
+      "cityName": "Glostrup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6974,12.3897": {
+      "cityName": "Glostrup",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7067,12.4031": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7077,12.4294": {
+      "cityName": "Herlev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
     }
   }
 }
