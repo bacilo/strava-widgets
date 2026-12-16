@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T21:58:20.205Z",
-  "totalActivities": 1971,
-  "geocodedActivities": 1818,
+  "generatedAt": "2026-12-16T00:56:06.699Z",
+  "totalActivities": 1973,
+  "geocodedActivities": 1820,
   "coveragePercent": 92,
-  "cacheSize": 18064,
-  "totalDistanceKm": 22131.9,
+  "cacheSize": 18078,
+  "totalDistanceKm": 22157.8,
   "geocoderVersion": "geonames-cities1000"
 }

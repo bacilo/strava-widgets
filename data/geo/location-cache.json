@@ -90321,6 +90321,76 @@
       "cityName": "Herlev",
       "countryName": "Denmark",
       "countryIso2": "DK"
+    },
+    "55.6587,12.5906": {
+      "cityName": "Christianshavn",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.7045,12.4682": {
+      "cityName": "Vanløse",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6979,12.4813": {
+      "cityName": "Vanløse",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.693,12.4986": {
+      "cityName": "Vanløse",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.691,12.5158": {
+      "cityName": "Frederiksberg",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6859,12.5363": {
+      "cityName": "Frederiksberg",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6818,12.5558": {
+      "cityName": "Copenhagen",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6739,12.5715": {
+      "cityName": "Indre By",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6602,12.573": {
+      "cityName": "Copenhagen",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6673,12.5452": {
+      "cityName": "Frederiksberg",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6712,12.5273": {
+      "cityName": "Valby",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6728,12.4823": {
+      "cityName": "Vigerslev",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6819,12.4686": {
+      "cityName": "Rødovre",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
+    },
+    "55.6943,12.4611": {
+      "cityName": "Rødovre",
+      "countryName": "Denmark",
+      "countryIso2": "DK"
     }
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "i223172838",
+  "name": "Copenhagen Running",
+  "type": "Run",
+  "start_date": "2026-12-15T15:32:16Z",
+  "start_date_local": "2026-12-15T16:32:16",
+  "distance": 13262.72,
+  "moving_time": 5047,
+  "elapsed_time": 5508,
+  "total_elevation_gain": 39.57131,
+  "average_speed": 2.625,
+  "max_speed": 3.667,
+  "average_heartrate": 154,
+  "max_heartrate": 182,
+  "start_latlng": [
+    55.658676,
+    12.590564
+  ],
+  "map": {
+    "summary_polyline": "wyurI_bzkAVXBDBN?HCZANC`@CVEd@SZGBc@d@EHCFIl@APBd@AN?LGj@Kr@C`@IbAAL@\\N|@F|@EVE`@CPE\\ELMz@ETCNEXEV@b@BJBBJJLTHb@H~@@FF\\@j@Kl@ARHf@PP@DBXA~@@P?ZAb@?HAXEl@Gr@APCZCd@AFAd@C`A?XM`AG`@Ij@Oz@AFIh@EXIz@?HCXGr@E|@G|@EXAFKp@I~@EZI~@APCb@CXCXGp@CRK^Op@I`@Md@Sj@KN[Zc@\\IPELKr@@DDLBDH\\HRDJXb@D@NTLFX`@JNJLDL@HAFCHEJQp@Wp@ADITQh@Qr@Yx@ITQj@IXO^IRUv@IPEPO`@Kr@CFGr@Dx@@VA\\?X@D@BPR^b@Hd@Ov@ELOn@Mh@AFQz@ADCLMv@CLANG\\Ot@CVCFKn@AFEVKx@BNDN?FCNWR]ZE@UNGV@BTH@@EBIVGLO`@Sv@Q^Q\\_@`@UXGHMP]FW\\C\\@LBP@RTpA@DAHKv@Wr@GNM^@F@\\?JCCWFA@?@CFEBKDGDO^SZEJ]f@KVWt@KR]l@GHUZSZEH_@j@CDMRCJAFYt@EREl@ITCDADCJCDIPKNGTAP?HCNI\\CZ?L?HAHADIDINA\\@DCJGDWd@G^CJ?NGr@Dh@AFI`@MPBHATAF?FBTIXCJBh@?FETEFC@QXMz@?LE`AGV?FEVAHGNOX@TPn@?v@ADDdABH?NCL?DCLCDABGJCDADIVGPCTUr@AHKp@BJHN@LCLAJANAN?DAFI^B`@BB@HCJGHKRGXANCR?VFZ?FOd@C^A\\@T@ZJ|@?n@?FIjA@f@BN@r@IbAG|@M^Kd@?X?NKbAAPi@|@??CVEj@EX?FMj@EVETENIh@Mz@AFMv@O~@ADCTKv@C\\ENMz@Mp@Ij@CPAPCXM~@ILKJIDGBGD_@JEBO?MEKGC@CBUBSJUF_@LYJWD]l@CBO\\CbA?LA~@@PANKdACVAXEn@Aj@?FA\\Ct@AFIz@CN?NCh@?H?`AAh@AXEbA?FAhA?F?bAADG~@?FAH@|@E|@CBAb@CLAbACP?FCn@C\\?`@EbAG~@?HCRCl@ANAb@G~@Cj@E`A?NAFG|@@FCdA?F?VE~@C|@CVAL?^E`ACJ?NCh@?b@ADAVAT?HC\\?h@?`@Aj@G`A@FCf@?FE\\?^I~@ANGbA?FAFGp@ALG~@AFCx@APGp@?FAbAEn@CTCh@AXC^?H?FEr@EVALA`@AVEbA?HCh@AVEj@ANCVEPADG\\?RAJ?h@@l@AHGz@???T@t@AT?XAh@?P?Z@\\?R?v@?PFr@?d@?`A?FCVCh@A`A?L?z@Ah@BV?F?F?FAp@E`@Ch@?FCx@@bA?H?bAAbA?LAx@?l@?x@?`@Cd@?PA^?FC~@Ax@Av@?HBd@E`A?F@z@C`A@bAA`@Cp@Av@Bx@@|@AXStBADAJ?X@Z@FB~@?Z?D?@AJAD?D@h@B`A?JL~@@d@Ad@?VA`@FdA?NEdAIbAANCx@C~@?HE`A@FC`AC`A?~@?Z?F?r@At@AbA?NAbA?F?bAAF?r@?PDbA?F?dAAPAbA?FIdA?FAdA?B?fA?LAdAAVAdA@P?`A?F?t@C`A@`AAV?x@CbAA`AA`AAbA?h@?bA?H?`@AV@`A?T?`@?F?FA`AATCbA?TC|@C~@Ct@@bA@H?bA?~@A`A?|@?`A?z@?f@?bAAbA?PA`AAdAE`A?NBbA?F?b@@x@A`A?DCh@Gd@?FCn@Gz@Ff@@FDXDr@?F@P?~@A~@AbA?LC`A?NA~@CfA?PA`A?H?`A?F?^Az@CdA?X?|@?`@C~@?DAbA?H?dAAPEfAAPAbAGx@YTc@PEDKFe@VCDe@VMH[Pa@\\KHOL[b@_@Zc@PC@]De@Fa@@a@CSBY@_@BI?a@FYLSJc@X]Va@VCB[H]HE?g@He@DI@UN_@b@YX]f@CDWXU`@Yb@Yb@QZIN_@l@CBa@ZYPc@RC@YLE@YNG@CBIFYRc@XE?[RSR?FA\\AFUFE?EAW?_@?e@CE@_@HOJMJY`@[^Yp@CFWZc@ZYTIF[Fe@Pc@J_@Fg@RABe@FE?G?WJe@JC?]Ce@@e@@e@DC@e@Hc@NC?]FE@a@LGBC@KBc@Ac@FO?OBa@@C@e@Ac@F]J_@FC?c@Fg@Le@J]Ja@H]F[PIBC@E@c@FC@[Fe@FEAc@JC@a@He@AEDABAHs@lOG@MD]PGDIDGFOHOJMDKJKFKFa@TC@a@RKFUHWHIB[LC@YNC?]BY@[Ce@JE@IFONGBULe@ZCB_@XC@UJC@a@PE?S@QJe@TC@ULI@a@TGBa@ZGF]P[^QTON_@^e@RWTIFOHOL_@^CBONSRUJKJ_@`@CB_@f@WXKP]j@CBYNGB_@Da@VKH_@\\CBCBc@PGFa@`@a@`@GHYRMJa@ZEDUZSTSF[Z[TML]b@CB[Z]\\e@\\CBOLIH]Ra@\\QFC@c@VYNY\\[V[\\]d@CB]^]Da@PE@[\\c@ZWTa@XCB[NUBKFYN]Pc@He@X]F[L_@HWLI@UFSXUBQIMAa@GEAe@AG@e@C_@?S?Q?KC_@Ae@AC?WXCd@E~@?D?v@@|@@VCd@Q^GDg@NC@KB_@Hg@Le@NIBC?g@Fc@FMFAH?h@C`@?RAXALAN?FC`@Ab@ANAn@Cd@CLG|@Cd@CVCLADKb@ELCHCDCDWb@a@b@CBOTA@IJIJOPQT_@d@W\\Wv@A@]^YX[`@Uj@?BCJA@C?U@MCIMYQe@GC@SPC?e@QAA_@MYKYMGCe@SUIMGYO_@SSH[ICA[[YUACKIYWYQUK]CK?G@e@?C@g@H]BWFIBe@JCBc@PC@e@NIBc@NGBc@LWJQFUFSDIBUHC@e@Rc@RC@ABGRAF@\\?FCn@@LHp@Hj@BVJz@Ht@@l@AFY^C@"
+  },
+  "source_provider": "intervals",
+  "source_raw_id": "i223172838",
+  "strava_id": null
+}

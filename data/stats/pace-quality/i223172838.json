@@ -1,0 +1,215 @@
+{
+  "activityId": "i223172838",
+  "signals": {
+    "decimation": {
+      "tier": "none",
+      "zeroAdvanceFraction": 0.01020408163265306,
+      "sampleCount": 1177
+    },
+    "gapProfile": {
+      "tier": "minor",
+      "gapFraction": 0.07970225127087872,
+      "recordingGapSec": 438,
+      "pauseSec": 1,
+      "spanSec": 5508
+    },
+    "impossibleSamples": {
+      "tier": "none",
+      "count": 0,
+      "maxImpliedSpeedMps": null,
+      "countInsideZeroAdvanceRun": 0
+    },
+    "elevation": {
+      "tier": "none",
+      "subGround": {
+        "flagged": false,
+        "minAltM": -0.8
+      },
+      "closureDrift": {
+        "state": "not-computable",
+        "deltaM": null,
+        "startEndDistM": null
+      },
+      "verticalRate": {
+        "flagged": false,
+        "worstRateMps": 0.6000000000000014,
+        "violatingSamples": 0
+      }
+    },
+    "unreliableSegments": {
+      "tier": "none",
+      "count": 0,
+      "totalMetres": 0,
+      "totalExcessMetres": 0,
+      "totalSeconds": 0,
+      "excessFraction": 0,
+      "mechanisms": []
+    },
+    "deviceEra": {
+      "family": "intervals-icu",
+      "rawDeviceName": null
+    },
+    "elapsedVsMoving": {
+      "ratio": 1.09,
+      "elapsedSec": 5508,
+      "movingSec": 5047
+    },
+    "pauseClassification": {
+      "intervalCount": 8,
+      "stationaryCount": 8,
+      "walkedCount": 0,
+      "ranThroughCount": 0,
+      "transportedCount": 0,
+      "notClassifiableCount": 0
+    },
+    "forgottenStop": {
+      "computable": true,
+      "reason": null,
+      "count": 1,
+      "totalSec": 1,
+      "longestSec": 1,
+      "creepCount": 0,
+      "creepTotalSec": 0,
+      "creepLongestSec": 0,
+      "pauseCount": 1,
+      "pauseTotalSec": 1,
+      "pauseLongestSec": 1
+    },
+    "anySevere": false,
+    "notComputableReason": null
+  },
+  "gapIntervals": [
+    {
+      "startSec": 756,
+      "endSec": 791,
+      "kind": "recording-gap"
+    },
+    {
+      "startSec": 910,
+      "endSec": 955,
+      "kind": "recording-gap"
+    },
+    {
+      "startSec": 1286,
+      "endSec": 1323,
+      "kind": "recording-gap"
+    },
+    {
+      "startSec": 1996,
+      "endSec": 2057,
+      "kind": "recording-gap"
+    },
+    {
+      "startSec": 2057,
+      "endSec": 2058,
+      "kind": "pause"
+    },
+    {
+      "startSec": 2328,
+      "endSec": 2368,
+      "kind": "recording-gap"
+    },
+    {
+      "startSec": 2932,
+      "endSec": 2961,
+      "kind": "recording-gap"
+    },
+    {
+      "startSec": 3901,
+      "endSec": 4092,
+      "kind": "recording-gap"
+    }
+  ],
+  "impossibleSamples": [],
+  "impossibleSamplesTruncated": false,
+  "zeroAdvanceRunProfile": {
+    "runCount": 10,
+    "longestRunSamples": 2,
+    "longestRunSec": 191,
+    "medianRunSamples": 1,
+    "p90RunSec": 74.89999999999995
+  },
+  "adaptiveWindowSec": 20,
+  "notComputableReason": null,
+  "elevationVerticalRateSamples": [],
+  "elevationVerticalRateSamplesTruncated": false,
+  "elevationLoopRadiusM": 100,
+  "elevationStartEndDistM": null,
+  "unreliableSegments": [],
+  "unreliableSegmentsTruncated": false,
+  "pauseIntervals": [
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 756,
+      "endSec": 791,
+      "seconds": 35,
+      "metres": 0,
+      "startMetres": 2122.2
+    },
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 910,
+      "endSec": 955,
+      "seconds": 45,
+      "metres": 0,
+      "startMetres": 2423.1
+    },
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 1286,
+      "endSec": 1323,
+      "seconds": 37,
+      "metres": 0,
+      "startMetres": 3347.7
+    },
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 1996,
+      "endSec": 2057,
+      "seconds": 61,
+      "metres": 0,
+      "startMetres": 5132.7
+    },
+    {
+      "source": "zero-advance-pause",
+      "pauseClass": "stationary",
+      "startSec": 2057,
+      "endSec": 2058,
+      "seconds": 1,
+      "metres": 0,
+      "startMetres": 5132.7
+    },
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 2328,
+      "endSec": 2368,
+      "seconds": 40,
+      "metres": 0,
+      "startMetres": 5854.7
+    },
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 2932,
+      "endSec": 2961,
+      "seconds": 29,
+      "metres": 0,
+      "startMetres": 7345
+    },
+    {
+      "source": "recording-gap",
+      "pauseClass": "stationary",
+      "startSec": 3901,
+      "endSec": 4092,
+      "seconds": 191,
+      "metres": 0,
+      "startMetres": 9792.2
+    }
+  ],
+  "pauseIntervalsTruncated": false
+}
