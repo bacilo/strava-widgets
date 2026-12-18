@@ -1,0 +1,100 @@
+{
+  "activityId": "i224378593",
+  "startDate": "2026-12-18T09:28:49Z",
+  "distanceSource": "native",
+  "efforts": [
+    {
+      "distance": "400m",
+      "durationSec": 134.4,
+      "paceSecPerKm": 335.9,
+      "startOffsetSec": 1937,
+      "endOffsetSec": 2071.4,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": {
+        "guard": "unreliable-segment",
+        "reason": "contaminated window: 400m in 111.4s at t=3696.0-3807.4s, intersecting an unreliable segment at t=3675.0-3700.0s (gap-adjacent, 144.7m/25.0s)",
+        "durationSec": 111.4,
+        "paceSecPerKm": 278.5,
+        "startOffsetSec": 3696,
+        "endOffsetSec": 3807.4
+      },
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1k",
+      "durationSec": 357.3,
+      "paceSecPerKm": 357.3,
+      "startOffsetSec": 1937,
+      "endOffsetSec": 2294.3,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": {
+        "guard": "unreliable-segment",
+        "reason": "contaminated window: 1k in 355.3s at t=3696.0-4051.3s, intersecting an unreliable segment at t=3675.0-3700.0s (gap-adjacent, 144.7m/25.0s)",
+        "durationSec": 355.3,
+        "paceSecPerKm": 355.3,
+        "startOffsetSec": 3696,
+        "endOffsetSec": 4051.3
+      },
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1mi",
+      "durationSec": 596.2,
+      "paceSecPerKm": 370.4,
+      "startOffsetSec": 2439,
+      "endOffsetSec": 3035.2,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": {
+        "guard": "unreliable-segment",
+        "reason": "contaminated window: 1mi in 586.4s at t=3696.0-4282.4s, intersecting an unreliable segment at t=3675.0-3700.0s (gap-adjacent, 144.7m/25.0s)",
+        "durationSec": 586.4,
+        "paceSecPerKm": 364.3,
+        "startOffsetSec": 3696,
+        "endOffsetSec": 4282.4
+      },
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "5k",
+      "durationSec": 1936.9,
+      "paceSecPerKm": 387.4,
+      "startOffsetSec": 1580,
+      "endOffsetSec": 3516.9,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": {
+        "guard": "unreliable-segment",
+        "reason": "contaminated window: 5k in 1930.8s at t=1937.0-3867.8s, intersecting an unreliable segment at t=3675.0-3700.0s (gap-adjacent, 144.7m/25.0s)",
+        "durationSec": 1930.8,
+        "paceSecPerKm": 386.2,
+        "startOffsetSec": 1937,
+        "endOffsetSec": 3867.8
+      },
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "10k",
+      "durationSec": 4717.3,
+      "paceSecPerKm": 471.7,
+      "startOffsetSec": 64,
+      "endOffsetSec": 4781.3,
+      "lowConfidence": false,
+      "demotion": {
+        "guard": "unreliable-segment",
+        "reason": "no clean 10k sub-interval covers the distance (longest clean sub-interval spans 7381.0m); contaminated window: 10k in 4717.3s at t=64.0-4781.3s, intersecting an unreliable segment at t=3675.0-3700.0s (gap-adjacent, 144.7m/25.0s)"
+      },
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    }
+  ],
+  "excludedFromRecords": false,
+  "contaminatedMetres": 144.7
+}

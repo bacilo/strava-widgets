@@ -90391,6 +90391,51 @@
       "cityName": "Rødovre",
       "countryName": "Denmark",
       "countryIso2": "DK"
+    },
+    "38.7598,-9.1166": {
+      "cityName": "Olivais",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7564,-9.1055": {
+      "cityName": "Cabo Ruivo",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7577,-9.098": {
+      "cityName": "Cabo Ruivo",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7643,-9.0949": {
+      "cityName": "Parque das Nações",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7737,-9.092": {
+      "cityName": "Parque das Nações",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7748,-9.0943": {
+      "cityName": "Parque das Nações",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7691,-9.0972": {
+      "cityName": "Parque das Nações",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7681,-9.1084": {
+      "cityName": "Olivais",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
+    },
+    "38.7649,-9.1249": {
+      "cityName": "Olivais",
+      "countryName": "Portugal",
+      "countryIso2": "PT"
     }
   }
 }
