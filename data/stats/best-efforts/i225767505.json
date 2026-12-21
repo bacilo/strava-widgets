@@ -1,0 +1,69 @@
+{
+  "activityId": "i225767505",
+  "startDate": "2026-12-21T08:42:18Z",
+  "distanceSource": "native",
+  "efforts": [
+    {
+      "distance": "400m",
+      "durationSec": 126.5,
+      "paceSecPerKm": 316.1,
+      "startOffsetSec": 295,
+      "endOffsetSec": 421.5,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1k",
+      "durationSec": 325.7,
+      "paceSecPerKm": 325.7,
+      "startOffsetSec": 295,
+      "endOffsetSec": 620.7,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "1mi",
+      "durationSec": 525.6,
+      "paceSecPerKm": 326.6,
+      "startOffsetSec": 257,
+      "endOffsetSec": 782.6,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "5k",
+      "durationSec": 1730.8,
+      "paceSecPerKm": 346.2,
+      "startOffsetSec": 127,
+      "endOffsetSec": 1857.8,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    },
+    {
+      "distance": "10k",
+      "durationSec": 3767,
+      "paceSecPerKm": 376.7,
+      "startOffsetSec": 103,
+      "endOffsetSec": 3870,
+      "lowConfidence": false,
+      "demotion": null,
+      "contaminated": null,
+      "wasPRAtTheTime": false,
+      "excludedFromRecords": false
+    }
+  ],
+  "excludedFromRecords": false,
+  "contaminatedMetres": 0
+}
