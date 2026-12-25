@@ -1,0 +1,25 @@
+{
+  "id": "i227602762",
+  "name": "Lisbon Running",
+  "type": "Run",
+  "start_date": "2026-12-25T09:06:56Z",
+  "start_date_local": "2026-12-25T09:06:56",
+  "distance": 3404.05,
+  "moving_time": 1245,
+  "elapsed_time": 6419,
+  "total_elevation_gain": 17.124685,
+  "average_speed": 2.686,
+  "max_speed": 3.396,
+  "average_heartrate": 123,
+  "max_heartrate": 150,
+  "start_latlng": [
+    38.772453,
+    -9.091755
+  ],
+  "map": {
+    "summary_polyline": "yvskFlvnv@B?RAB?HAH?JALARALAF?HAfBl@@?D?F@F@F?dF`@@D@RCJ?HA@IBE?A?OAGAKE_Nc@IC_@GE?SCEACAK?I@G?EAQAQAA?I@YCYASCECSCMEMAO?G@C@c@@KGUIe@GG?EAYSCE[Q_@GCCICM?E?K?a@CKA[AKAE?IA]Cc@EE?e@COAIAg@Cc@AE?e@CE?[?e@KA?[?i@EG?a@@E?O@YAE?YA]Ag@EC?C?EAQAC?c@CE?e@AWAKCE?MAI?O@Q?M@c@AG@I?UACAa@?GAGAGCg@Ce@?O?MACASHCB?@ADGXE^Cd@?RE@ACIMKYA?EFOd@Gd@G^ABADAF?TEPICEGEGCCKMUc@ACOg@EEG@C@OFSBSDAH@Py@^G@IF]fADJH`@?BVhADNFTFJBL@H??A@C@C@KFMD[?[GC@O?IB[T?DENE`@G\\[HC?g@SC?C?SCGA[AUEuMq@?E@WAKEICYEUAMC]?E?G@E?S?G?MA]?E@EAMa@{@CASEIAC?KCIACAKCICMGXAJDD@J@B@H@B?F@RBD@FFFBH?ZBHDJ@`@DB@P@R@FA`@AL@L?L?L@X@DAd@AB?DARIDA\\E@@NMT]X_@\\_@@C`@_@BC`@]\\YJK^WHELIDATM^QBAZ?B?H@\\AB?b@?B?D@^BL@h@BH?d@?D?L?N@T@T@R@B?x@HD?L@`@?b@DZBPBB?ZAH@X?D?NBF?H@T@H?ZBD?H@V?JARBJ?VBB?F@L?XDB?Z@B?H@D?^@b@?D?b@B^@d@?J@|@DT@D?P@J@J@b@BJ?P?X?b@BJ?b@@DAD?b@@J?TBR?B?ZAZB\\BB@N?P?H?D@RBPBn@n@@?DA\\JJFX@X?N?VBd@HB?`@@BBF?PHd@B`@HZ?D@NBD@LBd@AD?B?"
+  },
+  "source_provider": "intervals",
+  "source_raw_id": "i227602762",
+  "strava_id": null
+}
