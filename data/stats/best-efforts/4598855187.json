@@ -27,7 +27,7 @@
       "lowConfidence": false,
       "demotion": {
         "guard": "ceiling",
-        "reason": "implied 6.200 m/s exceeds personal ceiling 4.706 m/s by 1.494 m/s (1.28 x p90 3.676 m/s over 1932 filtered 1k efforts)"
+        "reason": "implied 6.200 m/s exceeds personal ceiling 4.706 m/s by 1.494 m/s (1.28 x p90 3.676 m/s over 1933 filtered 1k efforts)"
       },
       "contaminated": null,
       "wasPRAtTheTime": false,
@@ -42,7 +42,7 @@
       "lowConfidence": false,
       "demotion": {
         "guard": "ceiling",
-        "reason": "implied 4.747 m/s exceeds personal ceiling 4.589 m/s by 0.158 m/s (1.28 x p90 3.585 m/s over 1927 filtered 1mi efforts)"
+        "reason": "implied 4.747 m/s exceeds personal ceiling 4.589 m/s by 0.158 m/s (1.28 x p90 3.585 m/s over 1928 filtered 1mi efforts)"
       },
       "contaminated": null,
       "wasPRAtTheTime": false,

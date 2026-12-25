@@ -126,6 +126,13 @@
     "totalDistanceKm": 34.9
   },
   {
+    "cityName": "Parque das Nações",
+    "countryName": "Portugal",
+    "countryIso2": "PT",
+    "activityCount": 3,
+    "totalDistanceKm": 34.7
+  },
+  {
     "cityName": "Hell's Kitchen",
     "countryName": "United States",
     "countryIso2": "US",
@@ -152,13 +159,6 @@
     "countryIso2": "BG",
     "activityCount": 2,
     "totalDistanceKm": 31.9
-  },
-  {
-    "cityName": "Parque das Nações",
-    "countryName": "Portugal",
-    "countryIso2": "PT",
-    "activityCount": 2,
-    "totalDistanceKm": 31.3
   },
   {
     "cityName": "Bow",

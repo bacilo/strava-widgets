@@ -1145,10 +1145,10 @@
   {
     "periodStart": "2026-12-01T00:00:00.000Z",
     "periodLabel": "Dec 2026",
-    "totalKm": 237.37406000000001,
-    "runCount": 16,
-    "avgPaceMinPerKm": 5.929319600746039,
-    "elevationGain": 764.595988,
-    "totalMovingTimeMin": 1407.4666666666667
+    "totalKm": 240.77811000000003,
+    "runCount": 17,
+    "avgPaceMinPerKm": 5.931671557130614,
+    "elevationGain": 781.720673,
+    "totalMovingTimeMin": 1428.2166666666667
   }
 ]

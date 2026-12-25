@@ -2,14 +2,14 @@
   "currentStreak": 1,
   "longestStreak": 31,
   "withinCurrentStreak": true,
-  "currentStreakStart": "2026-12-23T00:00:00.000Z",
-  "currentStreakEnd": "2026-12-23T00:00:00.000Z",
+  "currentStreakStart": "2026-12-25T00:00:00.000Z",
+  "currentStreakEnd": "2026-12-25T00:00:00.000Z",
   "longestStreakStart": "2021-06-13T00:00:00.000Z",
   "longestStreakEnd": "2021-07-13T00:00:00.000Z",
   "weeklyConsistency": {
-    "currentStreak": 0,
+    "currentStreak": 22,
     "longestStreak": 35,
-    "totalConsistentWeeks": 383,
+    "totalConsistentWeeks": 384,
     "totalWeeks": 505,
     "minRunsPerWeek": 3
   }
